@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:pilem/screens/detail_screen.dart';
+import 'package:pilem/screens/favorite_screen.dart';
 import 'package:pilem/screens/home_screen.dart';
 
 void main() {
@@ -15,7 +17,7 @@ class MainApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.blue,
         ),
-      home: const HomeScreen()
+      home: const FavoriteScreen()
     );
   }
 }
